@@ -1,6 +1,20 @@
 # 一二和布布 · 小酒窝
 
-## S07 单镜动作验收 · 你不知道你对我多么重要
+## S07 重做 · 你不知道你对我多么重要
+
+[原图绑定带声样片](output/S07-rig.mp4) · [带帧号抽帧](output/S07-rig-frames.jpg) · [验收报告](output/S07-rig-report.md) · [180 帧检查数据](output/S07-rig-audit.csv)
+
+本次只制作 S07。保留旧版 `output/S07-vocal.mp4` 作为已对齐的原唱音源，重建时不要覆盖它。按下文第二版的环境安装依赖后，在仓库根目录执行以下命令。
+
+```sh
+sha256sum -c sources.sha256
+python s07_take.py
+python verify_s07_take.py
+```
+
+`s07_layers.py` 从一二、布布的侧面原图拆层，`s07_blocking.py` 控制足底落点、肩肘掌、头部与贴脸位置，`s07_take.py` 合成画面并原样复用 AAC。下方保留旧版说明和复现命令，供对照。
+
+## S07 旧版单镜动作验收 · 你不知道你对我多么重要
 
 [下载 S07 原唱带声版](output/S07-vocal.mp4) · [下载 S07 静音样片](output/S07-motion.mp4) · [带时间的动作抽帧](output/S07-frames.jpg)
 
