@@ -2,9 +2,9 @@
 
 ## S07 单镜动作验收 · 你不知道你对我多么重要
 
-[下载 S07 静音样片](output/S07-motion.mp4) · [带时间的动作抽帧](output/S07-frames.jpg)
+[下载 S07 原唱带声版](output/S07-vocal.mp4) · [下载 S07 静音样片](output/S07-motion.mp4) · [带时间的动作抽帧](output/S07-frames.jpg)
 
-1080 × 1920，30 fps，6.00 秒，H.264。歌词已烧录。仓库现有两版音轨均为器乐，当前样片暂缺原唱，未做声画对齐。只渲染 S07，保留其余镜头与两版旧片。
+1080 × 1920，30 fps，6.00 秒，H.264。歌词已烧录。带声版使用用户提供的原唱片段，音轨为 48 kHz 双声道 AAC。原样复制静音样片的视频流，180 帧画面与时间戳逐帧一致。只渲染 S07，保留其余镜头与两版旧片。
 
 ![S07 动作抽帧，截取角色与爱心区域](output/S07-frames.jpg)
 
@@ -21,7 +21,14 @@ python s07.py
 python verify_s07.py
 ```
 
-收到原唱素材后，`python s07.py --audio 文件路径 --start 起始秒数` 可从指定时间取六秒音轨，另存为 `output/S07-vocal.mp4`。用 `python verify_s07.py output/S07-vocal.mp4` 检查带声音版本。需另行试听核对原唱和歌词起点。
+用保留的静音样片和用户提供的 48 kHz MP3 合成带声版。以下命令使用解码后的前 288,000 个采样点，裁去末尾 16 毫秒近静音段。两轨均从零开始，时长均为 6.000 秒。原始 MP3 未单独入库。
+
+```sh
+ffmpeg -i output/S07-motion.mp4 -i xiaojiuwo-s07-original-audio.mp3 \
+  -map 0:v:0 -map 1:a:0 -c:v copy -af "atrim=end_sample=288000,asetpts=N/SR/TB" \
+  -c:a aac -b:a 256k -ar 48000 -movflags +faststart output/S07-vocal.mp4
+python verify_s07.py output/S07-vocal.mp4
+```
 
 `s07_pose.py` 编排步态、转身与环抱。`s07_bears.py` 根据仓库六张三视图逐帧重绘轮廓、五官和四肢。`s07_meadow.py` 绘制水彩星空、草地和字幕。固定机位，全程使用代码渲染。
 
