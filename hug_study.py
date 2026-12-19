@@ -124,7 +124,7 @@ def arm(p, q, near):
     return root, elbow, palm
 
 
-def sleeve(b, joints, press=0):
+def sleeve(b, joints, press=0, shoulder_allowance=72):
     """Skin the original U-shaped paw along a bent arm, with a deformable tip."""
     root, elbow, palm = joints
     x0, y0 = np.floor(np.min(joints, axis=0) - 98).astype(int)
@@ -158,7 +158,7 @@ def sleeve(b, joints, press=0):
     root_y = t * speed + np.minimum(along, 0)
     # On the high arm carry the upper stroke back under the scarf.
     join = smooth(110, 185, ax) * (not b)
-    edge = root_y + 72 * join * np.clip((12 - across) / 43, 0, 1)
+    edge = root_y + shoulder_allowance * join * np.clip((12 - across) / 43, 0, 1)
     cap = np.hypot(np.maximum(0, 6 - edge), np.abs(across) - 53)
     fade = np.maximum(
         np.clip((edge + 15) / 20, 0, 1) * (np.abs(across) < 46),

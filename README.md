@@ -1,5 +1,11 @@
 # 一二和布布 · 小酒窝
 
+## S08 灯火下的桥 · S01 花园小径
+
+[S08 无声版](output/S08-rig.mp4) · [S01 无声版](output/S01-rig.mp4) · [原唱对齐点、逐帧自检和复现](output/S08-S01-report.md) · [分镜](docs/xiaojiuwo/README.md)
+
+沿用 S07 的侧面原图和[拥抱原型](output/hug-study.md)。两镜均为 1080 × 1920、30 fps，已烧录歌词。S08 接抱姿，134 帧。S01 从花丛相认到隔空张开双爪，302 帧。两段均缺对应原唱音轨。
+
 ## S07 重做 · 你不知道你对我多么重要
 
 [原图绑定带声样片](output/S07-rig.mp4) · [带帧号抽帧](output/S07-rig-frames.jpg) · [验收报告](output/S07-rig-report.md) · [180 帧检查数据](output/S07-rig-audit.csv)
