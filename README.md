@@ -1,5 +1,11 @@
 # 一二和布布 · 小酒窝
 
+## S04 蛋糕店 · S05 拍立得相册
+
+[S04 无声成片](output/S04-rig.mp4) · [S05 无声成片](output/S05-rig.mp4) · [配唱对齐点、逐帧审计与复现](output/S04-S05-rig-report.md)
+
+两镜沿用 S07 的原图分层绑定和 S02、S03 的双行字幕。1080 × 1920、30 fps，分别为 294 帧和 151 帧。配唱位置取自[逐字参考表](docs/xiaojiuwo/vocal-cues.csv)，尚待母带复听。
+
 ## S02 星空与行星 · S03 彩虹云海
 
 [S02 无声成片](output/S02-rig.mp4) · [S03 无声成片](output/S03-rig.mp4) · [原唱对齐点、逐帧检查与复现](output/S02-S03-rig-report.md)

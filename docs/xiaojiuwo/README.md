@@ -1,6 +1,6 @@
 # 《小酒窝》七镜动作预研与分镜
 
-**制作进度**　[S08](../../output/S08-rig.mp4) 与 [S01](../../output/S01-rig.mp4) 已按下表制作无声版。[原唱对齐点与逐帧自检](../../output/S08-S01-report.md)。[S02](../../output/S02-rig.mp4) 与 [S03](../../output/S03-rig.mp4) 无声版已完成，见[对齐点与逐帧自检](../../output/S02-S03-rig-report.md)。[S06](../../output/S06-rig.mp4) 月夜卧室已制作无声版，见[逐帧报告](../../output/S06-rig-report.md)与[八镜清单及拼装方案](../../output/assembly-plan.md)。S07 样片保持原样，S04、S05 待产出。沿用第二版的七处场景和新版 S07 的角色分层，代码渲染，未使用视频模型。
+**制作进度**　[S08](../../output/S08-rig.mp4) 与 [S01](../../output/S01-rig.mp4) 已按下表制作无声版。[原唱对齐点与逐帧自检](../../output/S08-S01-report.md)。[S02](../../output/S02-rig.mp4) 与 [S03](../../output/S03-rig.mp4) 无声版已完成，见[对齐点与逐帧自检](../../output/S02-S03-rig-report.md)。[S06](../../output/S06-rig.mp4) 月夜卧室已制作无声版，见[逐帧报告](../../output/S06-rig-report.md)与[八镜清单及拼装方案](../../output/assembly-plan.md)。[S04](../../output/S04-rig.mp4) 与 [S05](../../output/S05-rig.mp4) 无声版见[配唱对齐点与逐帧审计](../../output/S04-S05-rig-report.md)。S07 样片保持原样。沿用第二版的七处场景和新版 S07 的角色分层，代码渲染，未使用视频模型。
 
 [原图绑定、静态测量和动作风险](rig-notes.md) · [逐字人声与帧号 CSV](vocal-cues.csv) · [S07 原有抽帧](../../output/S07-rig-frames.jpg)
 

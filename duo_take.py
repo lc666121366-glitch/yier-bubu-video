@@ -107,7 +107,7 @@ def frame(shot, f):
     return surface.makeImageSnapshot().toarray(colorType=sk.kRGBA_8888_ColorType)
 
 
-def render(shot):
+def render(shot, draw_frame=frame, counts=FRAMES):
     tmp = Path(f"work/S0{shot}-rig.mp4")
     tmp.parent.mkdir(exist_ok=True)
     spec = (
@@ -117,8 +117,8 @@ def render(shot):
         "-color_primaries bt709 -color_trc bt709 -movflags +faststart"
     )
     with subprocess.Popen([*spec.split(), str(tmp)], stdin=subprocess.PIPE) as proc:
-        for i in range(FRAMES[shot]):
-            proc.stdin.write(memoryview(frame(shot, i)))
+        for i in range(counts[shot]):
+            proc.stdin.write(memoryview(draw_frame(shot, i)))
             if i % 50 == 0:
                 print(shot, i, flush=True)
     if proc.returncode:
