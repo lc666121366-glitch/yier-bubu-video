@@ -1,5 +1,11 @@
 # 一二和布布 · 小酒窝
 
+## S02 星空与行星 · S03 彩虹云海
+
+[S02 无声成片](output/S02-rig.mp4) · [S03 无声成片](output/S03-rig.mp4) · [原唱对齐点、逐帧检查与复现](output/S02-S03-rig-report.md)
+
+两镜采用 S07 原图分层绑定，1080 × 1920、30 fps，分别为 306 帧和 285 帧，已烧录两行歌词。按[分镜](docs/xiaojiuwo/README.md)保留 S03 收步后的脸间亮缝。尚无这两句的原唱，时间按[逐字参考表](docs/xiaojiuwo/vocal-cues.csv)标注。
+
 ## S08 灯火下的桥 · S01 花园小径
 
 [S08 无声版](output/S08-rig.mp4) · [S01 无声版](output/S01-rig.mp4) · [原唱对齐点、逐帧自检和复现](output/S08-S01-report.md) · [分镜](docs/xiaojiuwo/README.md)
